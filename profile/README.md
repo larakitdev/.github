@@ -17,6 +17,7 @@ npx larakit install
 | [larakit](https://github.com/larakitdev/larakit) | Where Larakit is made: the UI, the protocol, the CLI and every language. Issues and pull requests go here. |
 | [larakit-go](https://github.com/larakitdev/larakit-go) | Larakit for Laravel Go, a read-only copy. |
 | [larakit-rust](https://github.com/larakitdev/larakit-rust) | Larakit for Laravel Rust, a read-only copy. |
+| [demo](https://github.com/larakitdev/demo) | A coffee shop admin panel with a year of made-up data, to try Larakit. |
 
 ## Packages
 
