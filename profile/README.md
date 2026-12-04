@@ -10,6 +10,8 @@ Today it works with [Laravel Go](https://laravel.com/go) and [Laravel Rust](http
 npx larakit install
 ```
 
+Try it at **[demo.larakit.com](https://demo.larakit.com)**.
+
 ## Repositories
 
 | Repository | What it is |
