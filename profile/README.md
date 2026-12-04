@@ -6,11 +6,15 @@ Larakit gives a Laravel app an admin panel. You describe tables, forms, actions 
 language, and Larakit serves them with a polished React UI that is built in, so there is no Node and no build step.
 Today it works with [Laravel Go](https://laravel.com/go) and [Laravel Rust](https://laravel.com/rust).
 
+<p align="center">
+  <a href="https://demo.larakit.com"><img alt="Try the live demo" src="demo-button.svg" height="52"></a>
+  &nbsp;
+  <a href="https://github.com/larakitdev/larakit#readme"><img alt="Read the docs" src="docs-button.svg" height="52"></a>
+</p>
+
 ```bash
 npx larakit install
 ```
-
-Try it at **[demo.larakit.com](https://demo.larakit.com)**.
 
 ## Repositories
 
