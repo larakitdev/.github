@@ -16,14 +16,35 @@ Today it works with [Laravel Go](https://laravel.com/go) and [Laravel Rust](http
 npx larakit install
 ```
 
-## Repositories
+## A screen in a few lines
 
-| Repository | What it is |
-| --- | --- |
-| [larakit](https://github.com/larakitdev/larakit) | Where Larakit is made: the UI, the protocol, the CLI and every language. Issues and pull requests go here. |
-| [larakit-go](https://github.com/larakitdev/larakit-go) | Larakit for Laravel Go, a read-only copy. |
-| [larakit-rust](https://github.com/larakitdev/larakit-rust) | Larakit for Laravel Rust, a read-only copy. |
-| [demo](https://github.com/larakitdev/demo) | A coffee shop admin panel with a year of made-up data, to try Larakit. |
+A table of posts with search and sorting, first in Go, then in Rust:
+
+```go
+larakit.For[models.Post]("posts", "Posts").Icon("file").
+	Columns(
+		larakit.Text("title", "Title").Sortable().Searchable(),
+		larakit.Badge("status", "Status"),
+		larakit.Text("created_at", "Created").Since().Sortable(),
+	)
+```
+
+```rust
+Resource::new("posts", "Posts", Post::query)
+    .icon("file")
+    .columns([
+        text("title", "Title", |p: &Post| p.title.clone())
+            .sortable(Post::title)
+            .searchable(Post::title),
+        badge("status", "Status", |p: &Post| p.status.clone()),
+        text("created_at", "Created", |p: &Post| p.created_at.to_string())
+            .since()
+            .sortable(Post::created_at),
+    ])
+```
+
+[Your first screen](https://github.com/larakitdev/larakit/blob/main/docs/getting-started/first-screen.md) adds a
+form, a filter, an action and a dashboard.
 
 ## Packages
 
